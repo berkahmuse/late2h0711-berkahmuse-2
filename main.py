@@ -8,7 +8,7 @@ TEXT = 'Boss, my cat sat on my phone, declined every alarm, and looked proud. I 
 def main() -> None:
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(TEXT + "\n", encoding="utf-8")
+    out.write_bytes((TEXT + chr(10)).encode("utf-8"))
 
 
 if __name__ == "__main__":
