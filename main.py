@@ -1,4 +1,3 @@
-# Entry: the cat declined every alarm. Deterministic; writes /output/entry.txt.
 from pathlib import Path
 
 TEXT = 'Boss, my cat sat on my phone, declined every alarm, and looked proud. I escaped at nine. Bringing pastries; she sends no apology.'
